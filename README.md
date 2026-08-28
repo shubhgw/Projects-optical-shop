@@ -1,5 +1,5 @@
 
-#### The Desktop App (.exe soon pushing ) is compatible only with  **1920x1080px** Resolution but in some weeks I will make it compatible for every resolution !
+#### The Desktop App (.exe soon pushing ..... for now u can use .pyw file ) is compatible only with  **1920x1080px** Resolution but in some weeks I will make it compatible for every resolution !
 
 # 🙏 Welcome to the README file of **shubhgw**'s picked Product <a href="https://github.com/shubhgw/opticalmanagement"> Optical Management V2</a>
 
